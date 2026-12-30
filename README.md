@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Mohamed Reehan 👋
 
-<!--
-**mohamedreehan/mohamedreehan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI & Data Science Student | Aspiring Data Scientist
 
-Here are some ideas to get you started:
+I'm an enthusiastic AI & Data Science student passionate about building intelligent solutions through Machine Learning, Data Analytics, and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎯 *CGPA:* 8.6
+- ☁️ *Certification:* Amazon web services assosiative
+- 💻 *Projects:* 4+ Projects
+- 🏢 *Internship:* Data Science & Analytics Intern at Future Interns
+
+### 🛠️ Skills & Technologies
+Python | Pandas | Scikit-learn | XGBoost | SQL | Power BI | Microsoft Azure
+
+### 🌱 Currently Learning
+- Data Structures & Algorithms (DSA)
+- Machine Learning Operations (MLOps)
+
+### 🎯 Career Interests
+Data Science | Machine Learning | Artificial Intelligence | Data Analytics
+
+✨ Always learning, building, and exploring new technologies!
+### Connect with me
+- https://www.linkedin.com/in/mohamed-reehan-67870132a/
